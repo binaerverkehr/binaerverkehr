@@ -3,7 +3,7 @@
 Software developer based in Tübingen, Germany. I build cross-platform desktop apps with **Flutter & Dart**, web backends with **Python & Django**, and **n8n** workflow automations, from architecture to release.
 
 **Currently:** Open to full-time roles & freelance projects (Remote or Tübingen/Stuttgart · DE & EN)  
-[Portfolio (jayimdahl.de)](https://jayimdahl.de) · [Speechius](https://speechius.com/) · [LinkedIn](https://www.linkedin.com/in/jayimdahl/) · [YouTube: SyntacOps (EN · 8k+)](https://www.youtube.com/c/SyntacOps) · [Binärverkehr (DE · 3k+)](https://www.youtube.com/@binaerverkehr)
+[Portfolio (jayimdahl.de)](https://jayimdahl.de) · [Speechius](https://speechius.com/) · [Nietzsche Club](https://nietzsche.club/) · [LinkedIn](https://www.linkedin.com/in/jayimdahl/) · [YouTube: SyntacOps (EN · 8k+)](https://www.youtube.com/c/SyntacOps) · [Binärverkehr (DE · 3k+)](https://www.youtube.com/@binaerverkehr)
 
 ---
 
@@ -20,6 +20,18 @@ Software developer based in Tübingen, Germany. I build cross-platform desktop a
       <strong><a href="https://speechius.com/">Speechius – Desktop Teleprompter (macOS &amp; Windows)</a></strong> <em>(Closed Source)</em><br /><br />
       Voice-activated teleprompter using local speech recognition to follow your speaking pace word by word, with capture exclusion for Zoom, Google Meet, Microsoft Teams &amp; OBS.<br /><br />
       <strong>Stack:</strong> Flutter · Dart · Riverpod · Drift (SQLite) · Vosk &amp; Apple Speech
+    </td>
+  </tr>
+  <tr>
+    <td width="205" valign="top">
+      <a href="https://nietzsche.club/">
+        <img src="./assets/nietzsche-club.jpg" alt="Nietzsche Club – Friedrich Nietzsche digital archive" width="195" />
+      </a>
+    </td>
+    <td width="435" valign="top">
+      <strong><a href="https://nietzsche.club/">Nietzsche Club – Friedrich Nietzsche Digital Archive</a></strong> <em>(German · Self-hosted)</em><br /><br />
+      Reading and research platform for all 19 public-domain works by Friedrich Nietzsche (790,000+ words), with instant full-text search across all works down to a single aphorism.<br /><br />
+      <strong>Stack:</strong> Python · Django &amp; Django Ninja · Astro (SSR) · TypeScript · Meilisearch · PostgreSQL · Docker &amp; Coolify
     </td>
   </tr>
   <tr>
